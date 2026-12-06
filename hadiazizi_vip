@@ -1,1 +1,94 @@
-hadi
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b12">
+  <title>هادی | Cyber Lab</title>
+  <style>
+    :root{--bg:#070b12;--panel:#0d1520;--line:#1b3540;--green:#00f5a0;--cyan:#00d9ff;--muted:#8aa2ad;--white:#e8f5f2}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(circle at 80% 0%,#102a30 0,transparent 34%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(0,245,160,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(0,245,160,.12) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+    .wrap{width:min(1050px,92%);margin:auto;position:relative}
+    header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid #183039}
+    .logo{font-weight:900;letter-spacing:1px;color:var(--green);font-size:18px}
+    nav a{color:var(--muted);text-decoration:none;margin-right:22px;font-size:13px}
+    nav a:hover{color:var(--green)}
+    .hero{padding:88px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+    .tag{color:var(--green);font-size:12px;letter-spacing:2px}
+    h1{font-size:clamp(36px,6vw,64px);line-height:1.25;margin:16px 0}
+    h1 span{color:var(--green);text-shadow:0 0 22px #00f5a044}
+    .lead{color:#a6bbc1;line-height:2;font-size:15px;max-width:540px}
+    .actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+    .btn{border:1px solid var(--green);padding:12px 18px;border-radius:7px;text-decoration:none;color:var(--green);font-size:13px;background:#00f5a00c}
+    .btn.primary{background:var(--green);color:#04110d;font-weight:bold}
+    .terminal{background:#081018;border:1px solid #1c4146;border-radius:12px;box-shadow:0 0 45px #00d9ff12;overflow:hidden;direction:ltr}
+    .termbar{padding:12px 15px;background:#101d28;border-bottom:1px solid #1c4146;color:#8aa2ad;font:12px monospace}
+    .dots{color:var(--green);margin-right:10px}
+    .termcontent{padding:22px;font:13px/2 monospace;color:#a8c3c5;min-height:230px}
+    .prompt{color:var(--green)}.cyan{color:var(--cyan)}.dim{color:#66808a}
+    .cursor{display:inline-block;width:8px;height:15px;background:var(--green);vertical-align:middle;animation:blink 1s steps(2) infinite}
+    @keyframes blink{50%{opacity:0}}
+    section{padding:28px 0 65px}
+    .section-title{font-size:22px;margin:0 0 20px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .card{background:linear-gradient(145deg,#0e1924,#09111a);border:1px solid #1a3540;border-radius:10px;padding:22px}
+    .card .ico{color:var(--green);font:22px monospace}
+    .card h3{font-size:16px;margin:14px 0 8px}
+    .card p{color:var(--muted);font-size:13px;line-height:1.9;margin:0}
+    .note{border-right:3px solid var(--cyan);padding:12px 16px;background:#00d9ff09;color:#9fb6bd;font-size:13px;line-height:1.9}
+    footer{border-top:1px solid #183039;padding:22px 0;color:#6f8993;font-size:12px;text-align:center}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding:55px 0 40px}.cards{grid-template-columns:1fr}nav a{margin-right:10px;font-size:12px}.terminal{max-width:100%}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">HADI<span style="color:#e8f5f2">.CYBER</span></div>
+      <nav><a href="#about">درباره</a><a href="#skills">حوزه‌ها</a><a href="#contact">ارتباط</a></nav>
+    </header>
+
+    <main>
+      <div class="hero" id="about">
+        <div>
+          <div class="tag">[ CYBERSECURITY • LEARNING • CODE ]</div>
+          <h1>به دنیای <span>سایبر</span><br>خوش اومدی.</h1>
+          <p class="lead">اینجا آزمایشگاه یادگیری امنیت سایبریه؛ جایی برای شناخت شبکه، لینوکس و برنامه‌نویسی، با تمرکز روی یادگیری عملی و امنیت مسئولانه.</p>
+          <div class="actions">
+            <a class="btn primary" href="#skills">مشاهده حوزه‌ها</a>
+            <a class="btn" href="#contact">ارتباط با من</a>
+          </div>
+        </div>
+        <div class="terminal" aria-label="نمای ترمینال نمایشی">
+          <div class="termbar"><span class="dots">● ● ●</span> hadi@cyber-lab: ~</div>
+          <div class="termcontent">
+            <div><span class="prompt">hadi@lab</span>:<span class="cyan">~</span>$ whoami</div>
+            <div>Cybersecurity learner</div>
+            <div><span class="prompt">hadi@lab</span>:<span class="cyan">~</span>$ skills --list</div>
+            <div class="dim">[01] Linux fundamentals</div>
+            <div class="dim">[02] Python programming</div>
+            <div class="dim">[03] Network security</div>
+            <div><span class="prompt">hadi@lab</span>:<span class="cyan">~</span>$ <span class="cursor"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <section id="skills">
+        <h2 class="section-title">حوزه‌های فعالیت</h2>
+        <div class="cards">
+          <article class="card"><div class="ico">&gt;_</div><h3>لینوکس و کالی</h3><p>آشنایی با محیط لینوکس، خط فرمان و ابزارهای آموزشی امنیت.</p></article>
+          <article class="card"><div class="ico">{ }</div><h3>برنامه‌نویسی پایتون</h3><p>ساخت اسکریپت، خودکارسازی کارها و یادگیری اصول کدنویسی.</p></article>
+          <article class="card"><div class="ico">⌘</div><h3>امنیت شبکه</h3><p>شناخت پروتکل‌ها، تحلیل ترافیک و ارزیابی امنیت در محیط مجاز.</p></article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">ارتباط</h2>
+        <div class="note">این وب‌سایت یک صفحه معرفی و نمونه‌کار است. تمرین‌های امنیتی فقط در آزمایشگاه شخصی یا با مجوز صریح انجام می‌شوند.</div>
+      </section>
+    </main>
+    <footer>© 2026 HADI.CYBER — ساخته‌شده برای یادگیری و امنیت مسئولانه</footer>
+  </div>
+</body>
+</html>
